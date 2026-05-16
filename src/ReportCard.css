@@ -1,0 +1,33 @@
+.student-container {
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.grade-form {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.grade-list {
+    margin-top: 10px;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.grade-value {
+    font-weight: bold;
+    color: #90ee90;
+}
+
+select {
+    color: white; 
+}
+
+select option {
+    color: black;      
+    background: white;    
+}

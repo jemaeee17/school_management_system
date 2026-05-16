@@ -1,0 +1,106 @@
+.file-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.file-name {
+    word-break: break-word;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.file-btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.cancel-btn {
+    background: rgba(255, 80, 80, 0.2);
+}
+
+.modal input[type="file"] {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.file-card {
+    position: relative;
+}
+
+.file-menu-container {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.file-menu-btn {
+    background: transparent;
+    border: none;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    padding: 4px 8px;
+
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.file-menu-btn:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.file-dropdown {
+    position: absolute;
+    top: 38px;
+    right: 0;
+
+    background: rgba(25,25,25,0.95);
+
+    border-radius: 12px;
+
+    padding: 6px;
+
+    min-width: 120px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.4);
+
+    z-index: 50;
+}
+
+.delete-option {
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ff6b6b;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+.delete-option:hover {
+    background: rgba(255,255,255,0.08);
+}

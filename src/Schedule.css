@@ -1,0 +1,198 @@
+.schedule-images {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.schedule-images img {
+    width: 100px;
+    height: 50px;         
+    max-height: 80px; 
+    aspect-ratio: 1 / 1;   
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.schedule-images img:hover {
+    transform: translateY(-3px) scale(1.02);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.schedule-preview {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.modal input[type="file"] {
+    color: white;
+    padding: 8px;
+    border-radius: 10px;
+
+    box-shadow:
+        inset 0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+.student-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 240px));
+    gap: 20px;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    overflow-y: auto;
+
+    padding: 40px 20px;
+
+    z-index: 999;
+}
+
+.preview-container {
+    position: relative;
+
+    max-width: 95%;
+    width: fit-content;
+
+    margin: auto;
+}
+
+.fullscreen-image {
+    max-width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+
+    display: block;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+}
+
+.close-preview {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ff4d4d;
+    color: white;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+
+    transition: 0.2s;
+}
+
+.close-preview:hover {
+    transform: scale(1.1);
+}
+
+/* CARD */
+.schedule-card {
+    position: relative;
+}
+
+/* MENU */
+.schedule-card-menu {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    z-index: 50;
+}
+
+/* 3 DOT BUTTON */
+.schedule-menu-btn {
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    padding: 4px 8px;
+
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.schedule-menu-btn:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+/* DROPDOWN */
+.schedule-dropdown {
+    position: absolute;
+
+    top: 38px;
+    right: 0;
+
+    background: rgba(20,20,20,0.96);
+
+    border-radius: 12px;
+
+    padding: 6px;
+
+    min-width: 180px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.45);
+}
+
+/* DELETE BUTTON */
+.schedule-delete-btn {
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ff6b6b;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+.schedule-delete-btn:hover {
+    background: rgba(255,255,255,0.08);
+}

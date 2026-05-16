@@ -1,0 +1,90 @@
+.settings-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+}
+
+.settings-container {
+    width: 100%;
+    max-width: 500px;
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    text-align: center;
+}
+
+.profile-preview {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 4px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.profile-placeholder {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 50px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 4px solid rgba(255, 255, 255, 0.1);
+}
+
+.settings-container input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    font-size: 15px;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.settings-container input[type="file"] {
+    padding: 10px;
+}
+
+.settings-btn {
+    margin-top: 10px;
+}
+
+.settings-container,
+.settings-container input {
+    box-sizing: border-box;
+}
